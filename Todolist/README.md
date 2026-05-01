@@ -1,0 +1,2 @@
+It supports features like marking tasks as completed, deleting tasks, filtering (All, Active, Completed), and clearing completed items.
+The app provides a clean user interface to improve productivity and helps users stay organized.
